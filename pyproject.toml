@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphmind"
+version = "0.0.1"
+description = "Graph-based multimodal memory and retrieval engine (learning/research project)"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+authors = [{ name = "Gerald Akorli" }]
+# P0 starts deliberately small. Add each dependency in the issue that needs it (see docs/decisions/0001).
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.13",
+  "networkx>=3.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "jupyter"]
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+
+[tool.ruff]
+line-length = 100

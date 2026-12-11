@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+
+# Data and artefacts (raw corpora and model caches stay out of git; data cards and small synthetic sets stay in)
+datasets/raw/
+datasets/processed/
+*.faiss
+*.npy
+models/
+neo4j_data/
+
+# Experiment outputs: commit JSON summaries, not large dumps
+experiments/results/**/*.parquet
+experiments/results/**/*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Frontend
+node_modules/
+.next/
