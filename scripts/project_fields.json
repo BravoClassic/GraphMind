@@ -1,0 +1,642 @@
+[
+{
+"n": 1,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Beginner",
+"effort": 3,
+"learning": "Reproducible environments (venv + pinned deps)",
+"research": "Foundations",
+"status": "Ready"
+},
+{
+"n": 2,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Beginner",
+"effort": 5,
+"learning": "Directed/undirected, weighted, simple vs multigraph, heterogeneous, bipartite",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 3,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Beginner",
+"effort": 6,
+"learning": "Space/time trade-offs of each representation",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 4,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Beginner",
+"effort": 5,
+"learning": "FIFO queue and why BFS explores in layers",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 5,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Recursion and the call stack; Python's recursion limit",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 6,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Intermediate",
+"effort": 7,
+"learning": "Edge relaxation",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 7,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Random walks and Markov chains",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 8,
+"priority": "P0",
+"component": "Graph algorithms",
+"difficulty": "Beginner",
+"effort": 4,
+"learning": "Differential testing against a reference implementation",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 9,
+"priority": "P1",
+"component": "Graph algorithms",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Degree, closeness, betweenness, eigenvector-style (PageRank) centrality",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 10,
+"priority": "P1",
+"component": "Graph algorithms",
+"difficulty": "Intermediate",
+"effort": 4,
+"learning": "PPR as a random walk with restart",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 11,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Beginner",
+"effort": 4,
+"learning": "Licensing (CC BY-SA, CC BY, public domain) and attribution",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 12,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Text extraction from PDF and its failure modes",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 13,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Standard NER labels vs domain concepts",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 14,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Normalisation (case, lemma, punctuation)",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 15,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Co-occurrence windows and PMI",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 16,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Intermediate",
+"effort": 4,
+"learning": "Property graphs vs RDF triples",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 17,
+"priority": "P0",
+"component": "Knowledge graph",
+"difficulty": "Advanced",
+"effort": 10,
+"learning": "MultiDiGraph modelling",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 18,
+"priority": "P1",
+"component": "Knowledge graph",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Property-graph DB vs relational vs RDF vs vector DB vs in-memory",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 19,
+"priority": "P1",
+"component": "Knowledge graph",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "MATCH/WHERE/WITH/RETURN, aggregation",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 20,
+"priority": "P1",
+"component": "Knowledge graph",
+"difficulty": "Advanced",
+"effort": 6,
+"learning": "Incremental vs batch construction",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 21,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "TF, IDF, document-length normalisation",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 22,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Beginner",
+"effort": 4,
+"learning": "Embedding spaces and what 'semantic similarity' means",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 23,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Intermediate",
+"effort": 4,
+"learning": "Exact vs approximate nearest neighbours",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 24,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "Reusing extraction on short queries",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 25,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Advanced",
+"effort": 10,
+"learning": "One-hop vs two-hop expansion",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 26,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Score normalisation (min-max, z-score, rank-based)",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 27,
+"priority": "P1",
+"component": "Retrieval",
+"difficulty": "Advanced",
+"effort": 6,
+"learning": "PPR as relevance propagation",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 28,
+"priority": "P0",
+"component": "Retrieval",
+"difficulty": "Intermediate",
+"effort": 4,
+"learning": "Explainability as a data contract",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 29,
+"priority": "P2",
+"component": "Retrieval",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Grounded generation",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 30,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Structural vs semantic features",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 31,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "Random walks as neighbourhood sampling",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 32,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Skip-gram with negative sampling",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 33,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Ranking evaluation for link prediction",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 34,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Advanced",
+"effort": 5,
+"learning": "Transductive vs inductive splits",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 35,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Node feature matrix H, adjacency with self-loops \u00c3",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 36,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Semi-supervised node classification",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 37,
+"priority": "P1",
+"component": "Graph ML",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "When graph structure helps (homophily) and when it doesn't",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 38,
+"priority": "P2",
+"component": "Graph ML",
+"difficulty": "Advanced",
+"effort": 6,
+"learning": "Inductive learning and neighbour sampling",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 39,
+"priority": "P1",
+"component": "Spectral & graphons",
+"difficulty": "Advanced",
+"effort": 6,
+"learning": "Laplacian properties (PSD, row sums 0)",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 40,
+"priority": "P1",
+"component": "Spectral & graphons",
+"difficulty": "Advanced",
+"effort": 6,
+"learning": "Spectral embedding",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 41,
+"priority": "P1",
+"component": "Spectral & graphons",
+"difficulty": "Intermediate",
+"effort": 4,
+"learning": "Bernoulli edges",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 42,
+"priority": "P1",
+"component": "Spectral & graphons",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "Block membership and probability matrix B",
+"research": "Foundations",
+"status": "Backlog"
+},
+{
+"n": 43,
+"priority": "P2",
+"component": "Spectral & graphons",
+"difficulty": "Research-level",
+"effort": 10,
+"learning": "W: [0,1]\u00b2 \u2192 [0,1] symmetric measurable",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 44,
+"priority": "P2",
+"component": "Spectral & graphons",
+"difficulty": "Advanced",
+"effort": 5,
+"learning": "Constant, block, multi-block, smooth (e.g. W(x,y)=xy or exp-decay) graphons",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 45,
+"priority": "P2",
+"component": "Spectral & graphons",
+"difficulty": "Research-level",
+"effort": 10,
+"learning": "Histogram / SBM approximation of a graphon",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 46,
+"priority": "P2",
+"component": "Spectral & graphons",
+"difficulty": "Research-level",
+"effort": 6,
+"learning": "Permutation-invariant comparisons",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 47,
+"priority": "P2",
+"component": "Spectral & graphons",
+"difficulty": "Research-level",
+"effort": 8,
+"learning": "Justifying (or not) dense, exchangeable assumptions on a real graph",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 48,
+"priority": "P1",
+"component": "Multimodal",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Contrastive image\u2013text training",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 49,
+"priority": "P1",
+"component": "Multimodal",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "Cross-modal edges",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 50,
+"priority": "P1",
+"component": "Multimodal",
+"difficulty": "Advanced",
+"effort": 6,
+"learning": "Merging ranked lists across modalities",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 51,
+"priority": "P2",
+"component": "Multimodal",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Speech recognition basics",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 52,
+"priority": "P2",
+"component": "Multimodal",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Frame sampling strategies",
+"research": "Research extension",
+"status": "Backlog"
+},
+{
+"n": 53,
+"priority": "P0",
+"component": "Evaluation",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Test-collection construction",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 54,
+"priority": "P0",
+"component": "Evaluation",
+"difficulty": "Intermediate",
+"effort": 5,
+"learning": "Set-based vs rank-based metrics",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 55,
+"priority": "P0",
+"component": "Evaluation",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Fair baselines",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 56,
+"priority": "P1",
+"component": "Evaluation",
+"difficulty": "Advanced",
+"effort": 8,
+"learning": "Ablation design",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 57,
+"priority": "P0",
+"component": "Platform & delivery",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Pydantic request/response schemas",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 58,
+"priority": "P0",
+"component": "Platform & delivery",
+"difficulty": "Intermediate",
+"effort": 8,
+"learning": "Graph layout choices",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 59,
+"priority": "P0",
+"component": "Platform & delivery",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Presenting explanations",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 60,
+"priority": "P1",
+"component": "Platform & delivery",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Honest data presentation",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 61,
+"priority": "P1",
+"component": "Platform & delivery",
+"difficulty": "Beginner",
+"effort": 4,
+"learning": "CI basics",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 62,
+"priority": "P1",
+"component": "Evaluation",
+"difficulty": "Intermediate",
+"effort": 6,
+"learning": "Benchmark hygiene (warm-up, repetitions)",
+"research": "Applied ML / IR",
+"status": "Backlog"
+},
+{
+"n": 63,
+"priority": "P0",
+"component": "Platform & delivery",
+"difficulty": "Intermediate",
+"effort": 10,
+"learning": "Technical writing for research",
+"research": "Systems",
+"status": "Backlog"
+},
+{
+"n": 64,
+"priority": "P0",
+"component": "Platform & delivery",
+"difficulty": "Beginner",
+"effort": 5,
+"learning": "Communicating technical depth concisely",
+"research": "Systems",
+"status": "Backlog"
+}
+]
